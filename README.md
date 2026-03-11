@@ -3,7 +3,7 @@
 Mini-aplicação de gestão de tarefas por projeto, desenvolvida como teste técnico.
 
 ## 🚀 Tecnologias Essenciais
-* **Backend:** Laravel 11.x, PHP 8.2+, SQLite
+* **Backend:** Laravel 12.x, PHP 8.2+, SQLite
 * **Frontend:** Vue 3 (Composition API), TypeScript, TailwindCSS 4, Pinia, Vue Router
 * **Testes:** PHPUnit (Backend), Vitest (Frontend)
 
